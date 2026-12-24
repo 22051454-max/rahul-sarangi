@@ -197,6 +197,10 @@ footer .cols a:hover{color:var(--or)}
 footer .cols b{display:block;color:var(--ink);margin-bottom:8px}
 footer .giant{font:900 clamp(80px,21vw,320px)/.78 var(--font-tight);letter-spacing:-.065em;margin-top:50px;white-space:nowrap;text-align:center}
 footer .giant sup{font-size:.25em;vertical-align:top;position:relative;top:.25em}
+footer .credit{display:flex;justify-content:center;align-items:center;gap:5px;padding:24px 0 18px;font-size:12px;color:var(--mute)}
+footer .credit .heart{color:var(--or)}
+footer .credit a{color:var(--ink);text-decoration:none}
+footer .credit a:hover{color:var(--or)}
 
 /* modal */
 .modal{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.88);display:none;place-items:center;padding:20px}

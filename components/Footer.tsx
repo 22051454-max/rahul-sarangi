@@ -29,6 +29,12 @@ export default function Footer() {
         <div className="giant">
           Sarangi<sup>®</sup>
         </div>
+        <div className="credit">
+          Made with <span className="heart" aria-hidden="true">♥</span> by{" "}
+          <a href="https://opulencebyte.com" target="_blank" rel="noopener">
+            Opulencebyte
+          </a>
+        </div>
       </div>
     </footer>
   );
