@@ -37,15 +37,3 @@ npx vercel --prod   # production
 ## Contact form
 
 The form does not send messages yet. Connect it in `onSubmit` in `components/ContactForm.tsx`.
-
-## Chatbot
-
-The chat button works as soon as the site is deployed. Answers come from `lib/chatbot.ts`, which reuses the content in `lib/content.ts`.
-
-By default it matches keywords to prepared answers. To get AI replies that handle free-form questions and other languages:
-
-1. Create an API key at https://platform.claude.com and set a monthly spend limit there.
-2. In Vercel open Project > Settings > Environment Variables and add `ANTHROPIC_API_KEY`.
-3. Redeploy.
-
-If the AI is ever unavailable, the chatbot falls back to the prepared answers. To use the key locally, copy `.env.example` to `.env.local`.
